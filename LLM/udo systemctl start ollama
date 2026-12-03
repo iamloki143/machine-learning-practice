@@ -1,0 +1,21 @@
+[0;1;32m●[0m ollama.service - Ollama Service
+     Loaded: loaded (]8;;file://lokesh-Acer-One-Z14-55M/etc/systemd/system/ollama.service\/etc/systemd/system/ollama.service]8;;\; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Wed 2026-12-02 11:54:51 IST; 1min 49s ago
+ Invocation: d2ad246d264d4bb5a315440efd781dea
+   Main PID: 9428 (ollama)
+      Tasks: 13[0;38:5:245m (limit: 8008)[0m
+     Memory: 82.9M (peak: 98.6M)
+        CPU: 676ms
+     CGroup: /system.slice/ollama.service
+             └─[0;38:5:245m9428 /usr/local/bin/ollama serve[0m
+
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.133+05:30 level=INFO source=images.go:1033 msg="total blobs: 0"
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.134+05:30 level=INFO source=images.go:1042 msg="total unused blobs removed: 0"
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.134+05:30 level=INFO source=routes.go:2546 msg="Listening on 127.0.0.1:11434 (version 0.40.19)"
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.136+05:30 level=INFO source=runner.go:60 msg="discovering available GPUs..."
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.576+05:30 level=WARN source=amd.go:470 msg="dropping ROCm device — no rocblas support for gfx target" device=ROCm0 gfx_target=gfx1036 supported="map[gfx1030:true gfx1100:true gfx1101:true gfx1102:true gfx1150:true gfx1151:true gfx1200:true gfx1201:true gfx908:true gfx90a:true gfx942:true gfx950:true]" hint="set HSA_OVERRIDE_GFX_VERSION to map to a supported target"
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.755+05:30 level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=4h43m51.082505702s consecutive_failures=0
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.764+05:30 level=INFO source=runner.go:405 msg="dropping integrated GPU; to enable, set OLLAMA_IGPU_ENABLE=1" id=0 library=Vulkan compute=0.0 name=Vulkan0 description="AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" pci_id=0000:03:00.0
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.764+05:30 level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="6.6 GiB" available="2.8 GiB"
+Dec 02 11:54:51 lokesh-Acer-One-Z14-55M ollama[9428]: time=2026-12-02T11:54:51.764+05:30 level=INFO source=routes.go:2596 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+Dec 02 11:55:23 lokesh-Acer-One-Z14-55M ollama[9428]: [GIN] 2026/12/02 - 11:55:23 | 200 |   1.28ms |       127.0.0.1 | GET      "/api/version"
