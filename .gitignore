@@ -23,3 +23,18 @@ env/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Google Cloud credentials
+google_service_account.json
+*service_account*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
